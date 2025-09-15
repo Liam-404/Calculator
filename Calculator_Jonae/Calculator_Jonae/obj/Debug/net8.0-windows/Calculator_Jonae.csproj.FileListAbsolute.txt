@@ -1,0 +1,17 @@
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\bin\Debug\net8.0-windows\Calculator_Jonae.exe
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\bin\Debug\net8.0-windows\Calculator_Jonae.deps.json
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\bin\Debug\net8.0-windows\Calculator_Jonae.runtimeconfig.json
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\bin\Debug\net8.0-windows\Calculator_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\bin\Debug\net8.0-windows\Calculator_Jonae.pdb
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.Form1.resources
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.Properties.Resources.resources
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.csproj.GenerateResource.cache
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.AssemblyInfoInputs.cache
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.AssemblyInfo.cs
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.csproj.CoreCompileInputs.cache
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\refint\Calculator_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.pdb
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\Calculator_Jonae.genruntimeconfig.cache
+C:\Users\JONAEGARRISON\source\repos\Calculator_Jonae\Calculator_Jonae\obj\Debug\net8.0-windows\ref\Calculator_Jonae.dll
